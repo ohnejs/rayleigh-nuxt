@@ -2,8 +2,8 @@ packages:
   - apps/*
 
 catalog:
-  ohnejs: 0.10.1
-  '@ohnejs/cms': 0.7.2
+  ohnejs: 0.11.0
+  '@ohnejs/cms': 0.7.3
   '@ohnejs/client': 0.4.0
   '@ohnejs/nuxt': 0.2.1
   nuxt: 4.6.4

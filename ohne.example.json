@@ -97,6 +97,6 @@
   },
   "smoke": ["/cms/records/Settings", "/cms/routes/resolve?path=/"],
   "stage": "alpha",
-  "ohne": "0.10.1",
+  "ohne": "0.11.0",
   "releasedAt": null
 }
